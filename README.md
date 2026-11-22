@@ -49,9 +49,9 @@ Portfolio: ............... xahabcse.me
 LinkedIn: ................ linkedin.com/in/xahabcse
 
 - GitHub Stats (auto-updated daily) -------
-Public Repos: ............ 46
+Public Repos: ............ 48
 Followers: ............... 0  ·  Following: 4
-Commits (last 12 months): . 4
+Commits (last 12 months): . 1012
 Top Language: ............ C# (14 repos)
 ```
 
